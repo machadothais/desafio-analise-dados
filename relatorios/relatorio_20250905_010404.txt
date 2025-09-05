@@ -1,0 +1,32 @@
+RELATÓRIO DE ANÁLISE DE TRANSAÇÕES
+==================================================
+
+Período analisado: 27/02/2010 a 15/01/2023
+Total de registros: 58,097
+Valor total movimentado: R$ 48,726,883.19
+Média por saque: R$ 838.72
+Contas ativas: 999
+
+TOP 10 CONTAS:
+ 1. Conta 220: R$ 586,291.12 (82.0 saques)
+ 2. Conta 225: R$ 559,308.83 (62.0 saques)
+ 3. Conta 157: R$ 516,552.63 (78.0 saques)
+ 4. Conta 199: R$ 410,258.50 (76.0 saques)
+ 5. Conta 365: R$ 354,355.21 (92.0 saques)
+ 6. Conta 391: R$ 346,377.60 (76.0 saques)
+ 7. Conta 898: R$ 345,502.55 (64.0 saques)
+ 8. Conta 697: R$ 306,999.57 (74.0 saques)
+ 9. Conta 197: R$ 269,404.17 (53.0 saques)
+10. Conta 904: R$ 268,274.64 (75.0 saques)
+
+Saques elevados: 7,693 (acima de R$ 441.53)
+
+DISTRIBUIÇÃO TEMPORAL:
+Horário de pico: 23h
+Segunda: 7176 saques
+Terça: 7429 saques
+Quarta: 7740 saques
+Quinta: 14147 saques
+Sexta: 7201 saques
+Sábado: 7308 saques
+Domingo: 7096 saques
